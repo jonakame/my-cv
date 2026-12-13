@@ -1,0 +1,4 @@
+
+## Task 11 · The HTML
+- **Prompt:** Read content/cv.txt and build a complete, single-page index.html using only the exact content from content/cv.txt. Requirements: clean semantic HTML5 (header, main, section, footer, proper heading hierarchy, ul/ol lists), lang="en", h1 in header, one section with id and h2 per top-level heading, h3 for sub-headings, contact info in footer only if in file, UTF-8 charset, viewport meta tag, title with name, link css/style.css in head and js/script.js before closing body, clickable links only if present in file. Constraints: do not invent or rephrase content, no placeholders/images, no inline CSS/JS, leave css/style.css and js/script.js empty.
+- **Result:** Generated semantic HTML5 `index.html` with all 6 CV sections from `content/cv.txt`, verified structure and source wording, and kept `css/style.css` and `js/script.js` empty.
