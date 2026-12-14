@@ -45,7 +45,7 @@ header {
 header h1,
 header p,
 header a {
-  max-width: 850px;
+  max-width: 880px;
   margin-right: auto;
   margin-left: auto;
 }
