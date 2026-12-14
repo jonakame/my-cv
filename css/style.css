@@ -261,3 +261,6 @@ footer p {
   height: 1px;
   opacity: 0;
 }
+#certificates ul {
+  margin-top: 0.75rem;
+}
