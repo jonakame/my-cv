@@ -10,3 +10,7 @@
 ## Task 13 · The JavaScript
 - **Prompt:** Read index.html and css/style.css first so you see the exact structure and CSS custom properties, then implement one small interactive feature in js/script.js: a button that copies the email address. Requirements: wait for DOMContentLoaded, find the mailto link inside the header, insert a button (type="button", class="copy-email-btn", label "Copy email") right after it, copy jona.kame@yahoo.com via navigator.clipboard.writeText on click, show "Copied!" for 2 seconds, and add matching styles for .copy-email-btn in css/style.css using existing :root variables. Constraints: all JavaScript strictly in js/script.js, do not modify index.html, zero console errors.
 - **Result:** Implemented an interactive "Copy email" button in `js/script.js` with matching theme styles in `css/style.css`, verified clipboard functionality and zero console errors without modifying `index.html`.
+
+## Task 15 · A feature branch
+- **Prompt:** Read content/cv.txt and index.html first so you match the exact HTML structure and real facts from the CV. Add a new semantic section with id="certificates" to index.html for "Certificates" using only factual details without inventing credentials, matching existing heading hierarchy and no inline styles.
+- **Result:** Added the Certificates section on the `add-certificates` branch across two commits, merged via a GitHub Pull Request into `main`, and deleted the merged branch locally and on GitHub.
