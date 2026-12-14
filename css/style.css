@@ -229,3 +229,35 @@ footer p {
     padding: 1rem 1.25rem;
   }
 }
+
+.copy-email-btn {
+  margin-left: 0.5rem;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--light-blue);
+  border-radius: 4px;
+  background: var(--light-blue);
+  color: var(--navy);
+  font: inherit;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.copy-email-btn:hover {
+  border-color: var(--warm-white);
+  background: var(--warm-white);
+}
+
+.copy-email-btn:focus-visible {
+  outline: 3px solid var(--warm-white);
+  outline-offset: 3px;
+}
+
+.clipboard-fallback {
+  position: fixed;
+  top: 0;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
