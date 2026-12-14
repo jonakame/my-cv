@@ -2,6 +2,10 @@
 
 A semantic, responsive Curriculum Vitae (CV) web page presenting the professional profile, experience, education, and certifications of **Jona Kame**, Public Policy & EU Integration Expert. This project was built as part of the **Holberton School — Git & SCM Basics** curriculum to practice structured Git workflows, feature branching, Pull Requests, merge conflict resolution, and AI-assisted development.
 
+## Live Website
+
+View the published CV online: [https://jonakame.github.io/my-cv/](https://jonakame.github.io/my-cv/)
+
 ## Project Structure
 
     my-cv/
